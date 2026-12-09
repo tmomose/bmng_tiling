@@ -23,7 +23,7 @@ warnings.filterwarnings("ignore", category=NotGeoreferencedWarning)
 
 # --- Configuration ---
 WORK_DIR = Path("./bmng_offline")
-DB_PATH = WORK_DIR / "bmng_japan_taiwan.db"
+DB_PATH = WORK_DIR / "bmng_japan.db"
 
 # Custom server identifier stored in the SQLite DB and matched by TkinterMapView
 TILE_SERVER_URL = "https://bmng.offline.local/{z}/{x}/{y}.jpg"
@@ -45,7 +45,7 @@ BMNG_SOURCES = {
 }
 
 # Region of Interest for high-resolution tiles (Zoom 5-10)
-ROI_BOUNDS = (101.25, 11.25, 157.5, 56.25)  # (west, south, east, north)
+ROI_BOUNDS = (122., 24., 149., 46.)  # (west, south, east, north)
 
 
 # ---------------------------------------------------------------------------
