@@ -1,0 +1,7 @@
+*.pyc
+*.db
+*.tif
+*.jpg
+*.png
+
+bmng_offline
